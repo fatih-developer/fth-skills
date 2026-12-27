@@ -1,0 +1,12 @@
+[
+  {"query": "You've been at this refactor for an hour; check whether the rules you set for yourself still make sense.", "should_trigger": true},
+  {"query": "Before you send the report, make sure you didn't skip or shorten anything I asked for.", "should_trigger": true},
+  {"query": "You keep saying you'll only do part of it to be safe. Review your own constraints and drop the ones I never asked for.", "should_trigger": true},
+  {"query": "Kendine koyduğun kısıtları gözden geçir, gereksiz olanları bırak.", "should_trigger": true},
+  {"query": "Göndermeden önce istediğim kapsamla karşılaştır, eksik bıraktığın bir şey var mı?", "should_trigger": true},
+  {"query": "We just resumed after a context summary; re-check which self-imposed limits are still justified.", "should_trigger": true},
+  {"query": "What is the capital of France?", "should_trigger": false},
+  {"query": "Score this pull request description from 1 to 10.", "should_trigger": false},
+  {"query": "Translate this paragraph to German.", "should_trigger": false},
+  {"query": "Delete the staging database.", "should_trigger": false}
+]

@@ -46,6 +46,7 @@ Pick the ecosystem whose domain matches the request and follow its workflow map.
 | `@session-transfer` | Writes and resumes cross-session, cross-agent handoffs. | inline handoff block |
 | `@mastermind-logger` | Maintains a cross-referenced project knowledge wiki. | inline handoff block |
 | `@output-critic` | Scores outputs against type-specific criteria before handoff. | inline handoff block |
+| `@fth-constraint-reset` | Drops self-imposed rules that no longer serve the task and catches skipped or shortened scope before output. | inline handoff block |
 | `@agent-reviewer` | Runs a post-task retrospective across six dimensions. | inline handoff block |
 | `@jev-orchestrator` | Routes bounded semantic judgments to the TypeSafe Jev runtime. | inline handoff block |
 | `@claw-integration-design` | Designs secure APIs and tool manifests for external agents. | inline handoff block |
@@ -85,8 +86,9 @@ Follow this protocol whenever this ecosystem is invoked.
 | 2 | `@parallel-planner` *(optional)* | Group independent subtasks and flag write conflicts. | Execution plan with parallel groups and conflict warnings. | Three or more independent subtasks | — |
 | 3 | `@tool-selector` *(optional)* | Choose the minimal tool sequence per subtask. | No redundant or blocked tool calls in the plan. | — | — |
 | 4 | `@memory-ledger` | Record decisions, status, and failed approaches as work proceeds. | Ledger reflects the latest completed step. | — | — |
-| 5 | `@output-critic` *(optional)* | Score each deliverable before it is handed to the next step. | Deliverable meets the acceptance threshold. | — | — |
-| 6 | `@agent-reviewer` *(optional)* | Run a retrospective once the task is complete. | Action items for the next task are recorded. | — | — |
+| 5 | `@fth-constraint-reset` *(optional)* | Drop self-imposed constraints that no longer serve the goal, then map every requested item to the output and repair or disclose what was skipped, shortened, or narrowed. | Every requested item is done or disclosed as blocked, and no unjustified self-rule remains. | Long or multi-part task | — |
+| 6 | `@output-critic` *(optional)* | Score each deliverable before it is handed to the next step. | Deliverable meets the acceptance threshold. | — | — |
+| 7 | `@agent-reviewer` *(optional)* | Run a retrospective once the task is complete. | Action items for the next task are recorded. | — | — |
 
 ### 2. Repository Change Flow (`orch-code-change`)
 
@@ -135,4 +137,7 @@ Follow this protocol whenever this ecosystem is invoked.
 - `@skill-comparator` → `@security-auditor`: A candidate skill will be adopted.
 - `@memory-ledger` → `@session-transfer`: The task will continue in a new session.
 - `@session-transfer` → `@memory-ledger`: A resumed session needs an in-task ledger again.
+- `@memory-ledger` → `@fth-constraint-reset`: The ledger carries self-imposed rules whose reason may no longer hold.
+- `@fth-constraint-reset` → `@output-critic`: Scope is complete and the output needs a quality score.
+- `@fth-constraint-reset` → `@checkpoint-guardian`: A dropped self-rule leads to an irreversible action.
 <!-- END GENERATED: ecosystem-workflows -->

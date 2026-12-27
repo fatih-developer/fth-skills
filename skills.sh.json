@@ -22,6 +22,7 @@
         "claw-integration-design",
         "context-compressor",
         "error-recovery",
+        "fth-constraint-reset",
         "jev-orchestrator",
         "mastermind-logger",
         "memory-ledger",

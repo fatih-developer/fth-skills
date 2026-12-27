@@ -41,6 +41,9 @@
     "output-critic": {
       "role": "Scores outputs against type-specific criteria before handoff."
     },
+    "fth-constraint-reset": {
+      "role": "Drops self-imposed rules that no longer serve the task and catches skipped or shortened scope before output."
+    },
     "agent-reviewer": {
       "role": "Runs a post-task retrospective across six dimensions."
     },
@@ -97,6 +100,13 @@
           "skill": "memory-ledger",
           "do": "Record decisions, status, and failed approaches as work proceeds.",
           "done_when": "Ledger reflects the latest completed step."
+        },
+        {
+          "skill": "fth-constraint-reset",
+          "do": "Drop self-imposed constraints that no longer serve the goal, then map every requested item to the output and repair or disclose what was skipped, shortened, or narrowed.",
+          "done_when": "Every requested item is done or disclosed as blocked, and no unjustified self-rule remains.",
+          "optional": true,
+          "condition": "Long or multi-part task"
         },
         {
           "skill": "output-critic",
@@ -253,6 +263,21 @@
       "from": "session-transfer",
       "to": "memory-ledger",
       "when": "A resumed session needs an in-task ledger again"
+    },
+    {
+      "from": "memory-ledger",
+      "to": "fth-constraint-reset",
+      "when": "The ledger carries self-imposed rules whose reason may no longer hold"
+    },
+    {
+      "from": "fth-constraint-reset",
+      "to": "output-critic",
+      "when": "Scope is complete and the output needs a quality score"
+    },
+    {
+      "from": "fth-constraint-reset",
+      "to": "checkpoint-guardian",
+      "when": "A dropped self-rule leads to an irreversible action"
     }
   ]
 }

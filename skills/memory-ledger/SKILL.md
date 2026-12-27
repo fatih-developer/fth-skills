@@ -149,11 +149,12 @@ After **3+ significant updates** to the ledger (each completion of a subtask), e
 **Ecosystem:** `@ecosystem-orchestration` — Agent Orchestration.
 
 **Workflows:**
-- **Complex Task Execution Flow** (`orch-complex-task`, step 4 of 6): next → `@output-critic` *(optional)*.
+- **Complex Task Execution Flow** (`orch-complex-task`, step 4 of 7): next → `@fth-constraint-reset` *(optional)*.
 - **Knowledge Capture Flow** (`orch-knowledge`, step 1 of 2): next → `@mastermind-logger`.
 
 **Direct handoffs:**
 - `@session-transfer` — The task will continue in a new session.
+- `@fth-constraint-reset` — The ledger carries self-imposed rules whose reason may no longer hold.
 
 **Handoff contract:** pass results to the next skill through an inline *Handoff* block in your reply with the fields `skill`, `workflow`, `created_at`, `inputs`, `summary`, and `next` (the handoff contract of `@ecosystem-orchestration`). If a next skill is not installed, continue with its step from the ecosystem map, or install it with `npx skills add fatih-developer/fth-skills --skill <name>` after the user agrees.
 <!-- END GENERATED: handoffs -->
