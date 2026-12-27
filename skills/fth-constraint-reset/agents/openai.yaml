@@ -1,0 +1,7 @@
+interface:
+  display_name: "FTH Constraint Reset"
+  short_description: "Drop self-imposed rules that no longer serve the task and catch skipped, shortened, or narrowed parts before sending output."
+  default_prompt: "Use $fth-constraint-reset to review the constraints you set for yourself in this task, drop the unnecessary ones, and check the output against the full requested scope before sending."
+
+policy:
+  allow_implicit_invocation: true

@@ -149,7 +149,7 @@ Complexity-based estimates when duration is unknown:
 **Ecosystem:** `@ecosystem-orchestration` — Agent Orchestration.
 
 **Workflows:**
-- **Complex Task Execution Flow** (`orch-complex-task`, step 2 of 6): next → `@tool-selector` *(optional)*.
+- **Complex Task Execution Flow** (`orch-complex-task`, step 2 of 7): next → `@tool-selector` *(optional)*.
 
 **Handoff contract:** pass results to the next skill through an inline *Handoff* block in your reply with the fields `skill`, `workflow`, `created_at`, `inputs`, `summary`, and `next` (the handoff contract of `@ecosystem-orchestration`). If a next skill is not installed, continue with its step from the ecosystem map, or install it with `npx skills add fatih-developer/fth-skills --skill <name>` after the user agrees.
 <!-- END GENERATED: handoffs -->
