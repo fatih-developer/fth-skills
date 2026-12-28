@@ -1,0 +1,10 @@
+[
+  {"query": "While implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt, and show them to me at the end with the other options you considered.", "should_trigger": true},
+  {"query": "Build the settings page, and at the end tell me which choices you made on your own.", "should_trigger": true},
+  {"query": "Promptta olmayan tasarım kararlarını not al, sonunda düşündüğün diğer seçeneklerle birlikte tablo halinde ver.", "should_trigger": true},
+  {"query": "What alternatives did you consider for the decisions you made in this API?", "should_trigger": true},
+  {"query": "What is 15% of 240?", "should_trigger": false},
+  {"query": "Summarize where we left off so a new session can continue.", "should_trigger": false},
+  {"query": "Translate this README into Turkish.", "should_trigger": false},
+  {"query": "Score this report from 1 to 10.", "should_trigger": false}
+]

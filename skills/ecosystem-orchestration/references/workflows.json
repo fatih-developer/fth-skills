@@ -32,6 +32,9 @@
     "memory-ledger": {
       "role": "Keeps an in-task ledger of decisions, status, and failed approaches."
     },
+    "fth-decision-log": {
+      "role": "Logs taste and design decisions the prompt left open and reports them with the options considered and why."
+    },
     "session-transfer": {
       "role": "Writes and resumes cross-session, cross-agent handoffs."
     },
@@ -253,6 +256,11 @@
       "from": "session-transfer",
       "to": "memory-ledger",
       "when": "A resumed session needs an in-task ledger again"
+    },
+    {
+      "from": "fth-decision-log",
+      "to": "memory-ledger",
+      "when": "The task will be handed to another instance and the decisions must survive"
     }
   ]
 }

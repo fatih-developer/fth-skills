@@ -5,7 +5,7 @@
 **Curated AI agent skills for coding workflows, decision-making, and agentic task safety**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Skills: 79](https://img.shields.io/badge/skills-79%20Public-brightgreen.svg)](#-available-skills)
+[![Skills: 80](https://img.shields.io/badge/skills-80%20Public-brightgreen.svg)](#-available-skills)
 [![Platform: skills.sh](https://img.shields.io/badge/platform-skills.sh-black.svg)](https://skills.sh/)
 
 _Reusable instruction packs for the [skills.sh](https://skills.sh/) ecosystem — works with Claude Code, Cursor, Copilot, Gemini CLI, and more._
@@ -71,12 +71,12 @@ npx clawhub inspect <skill-slug> --files
 
 ---
 
-## 🎯 Available Skills (79 Public)
+## 🎯 Available Skills (80 Public)
 
 Skills are grouped into **ecosystems**. Each ecosystem has a hub skill (`ecosystem-*`) that picks a workflow, checks which member skills are installed, runs them in order with explicit handoffs, and falls back gracefully when a member is missing. Install a hub to get the routing, then add members as you need them.
 
 <!-- BEGIN GENERATED: skill-catalog (generated from the ecosystem workflow map by build_ecosystems.py — do not edit by hand) -->
-### Agent Orchestration (16 + hub)
+### Agent Orchestration (17 + hub)
 
 _Plan, execute, recover, remember, and review multi-step agent work; connect external agents safely._ Workflows: `orch-complex-task`, `orch-code-change`, `orch-resilience`, `orch-agent-connectivity`, `orch-knowledge`.
 
@@ -91,6 +91,7 @@ _Plan, execute, recover, remember, and review multi-step agent work; connect ext
 | **error-recovery** | `--skill error-recovery` | Classify errors and apply the right recovery strategy. No blind retries. |
 | **context-compressor** | `--skill context-compressor` | Compress context by 70% while preserving critical information. Decisions, errors, and data never lost. |
 | **memory-ledger** | `--skill memory-ledger` | Structured task memory — tracks decisions, bugs, status, and preferences throughout multi-step tasks. |
+| **fth-decision-log** | `--skill fth-decision-log` | Log the taste and design decisions not in the prompt while working, then report them with the options considered and why. |
 | **session-transfer** | `--skill session-transfer` | Saves and resumes immutable, indexed session handoffs across Claude Code, Codex, and OpenCode. |
 | **mastermind-logger** | `--skill mastermind-logger` | Keeps a cross-referenced project knowledge wiki updated with durable learnings. |
 | **output-critic** | `--skill output-critic` | Score output quality by type-specific criteria, make accept/reject decisions, suggest improvements. |
