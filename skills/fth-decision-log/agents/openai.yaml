@@ -1,0 +1,7 @@
+interface:
+  display_name: "FTH Decision Log"
+  short_description: "Log the taste and design decisions not in the prompt while working, then report them with the options considered and why."
+  default_prompt: "Use $fth-decision-log while implementing this: keep a running list of the decisions my prompt did not specify and give me a Decision / Other options considered / Why table at the end."
+
+policy:
+  allow_implicit_invocation: true

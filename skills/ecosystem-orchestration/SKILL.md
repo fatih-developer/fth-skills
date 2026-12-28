@@ -43,6 +43,7 @@ Pick the ecosystem whose domain matches the request and follow its workflow map.
 | `@error-recovery` | Classifies failures and applies bounded recovery strategies. | inline handoff block |
 | `@context-compressor` | Compresses long context while keeping decisions and errors. | inline handoff block |
 | `@memory-ledger` | Keeps an in-task ledger of decisions, status, and failed approaches. | inline handoff block |
+| `@fth-decision-log` | Logs taste and design decisions the prompt left open and reports them with the options considered and why. | inline handoff block |
 | `@session-transfer` | Writes and resumes cross-session, cross-agent handoffs. | inline handoff block |
 | `@mastermind-logger` | Maintains a cross-referenced project knowledge wiki. | inline handoff block |
 | `@output-critic` | Scores outputs against type-specific criteria before handoff. | inline handoff block |
@@ -135,4 +136,5 @@ Follow this protocol whenever this ecosystem is invoked.
 - `@skill-comparator` → `@security-auditor`: A candidate skill will be adopted.
 - `@memory-ledger` → `@session-transfer`: The task will continue in a new session.
 - `@session-transfer` → `@memory-ledger`: A resumed session needs an in-task ledger again.
+- `@fth-decision-log` → `@memory-ledger`: The task will be handed to another instance and the decisions must survive.
 <!-- END GENERATED: ecosystem-workflows -->
